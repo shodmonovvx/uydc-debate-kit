@@ -1,0 +1,137 @@
+{
+  "schema": "uydc.bundled.motions/1",
+  "items": [
+    {
+      "id": "motion-homework",
+      "review_status": "draft",
+      "topic": "education",
+      "difficulty": "starter",
+      "motion": {
+        "en": "This house would replace homework with school-day projects.",
+        "uz": "Bu palata uy vazifasini dars vaqtidagi loyihalar bilan almashtirgan boʻlardi.",
+        "ru": "Эта палата заменила бы домашние задания проектами в течение учебного дня."
+      }
+    },
+    {
+      "id": "motion-phones",
+      "review_status": "draft",
+      "topic": "technology",
+      "difficulty": "starter",
+      "motion": {
+        "en": "This house would ban phones during school hours.",
+        "uz": "Bu palata dars vaqtida telefonlarni taqiqlagan boʻlardi.",
+        "ru": "Эта палата запретила бы телефоны во время уроков."
+      }
+    },
+    {
+      "id": "motion-uniforms",
+      "review_status": "draft",
+      "topic": "education",
+      "difficulty": "starter",
+      "motion": {
+        "en": "This house would let students choose their own school clothes.",
+        "uz": "Bu palata oʻquvchilarga maktab kiyimini oʻzlari tanlashga ruxsat bergan boʻlardi.",
+        "ru": "Эта палата разрешила бы ученикам самим выбирать школьную одежду."
+      }
+    },
+    {
+      "id": "motion-exchange",
+      "review_status": "draft",
+      "topic": "culture",
+      "difficulty": "starter",
+      "motion": {
+        "en": "This house believes every school should have a student exchange partner abroad.",
+        "uz": "Bu palata har bir maktabning chet elda oʻquvchilar almashinuvi boʻyicha hamkori boʻlishi kerak deb hisoblaydi.",
+        "ru": "Эта палата считает, что у каждой школы должен быть партнёр по обмену учениками за рубежом."
+      }
+    },
+    {
+      "id": "motion-four-day-week",
+      "review_status": "draft",
+      "topic": "economy",
+      "difficulty": "intermediate",
+      "motion": {
+        "en": "This house supports a four-day working week.",
+        "uz": "Bu palata toʻrt kunlik ish haftasini qoʻllab-quvvatlaydi.",
+        "ru": "Эта палата поддерживает четырёхдневную рабочую неделю."
+      }
+    },
+    {
+      "id": "motion-tourism-tax",
+      "review_status": "draft",
+      "topic": "economy",
+      "difficulty": "intermediate",
+      "motion": {
+        "en": "This house would introduce a tourist tax to protect historic cities.",
+        "uz": "Bu palata tarixiy shaharlarni asrash uchun turistik soliq joriy qilgan boʻlardi.",
+        "ru": "Эта палата ввела бы туристический налог для защиты исторических городов."
+      }
+    },
+    {
+      "id": "motion-public-transport",
+      "review_status": "draft",
+      "topic": "environment",
+      "difficulty": "intermediate",
+      "motion": {
+        "en": "This house would make public transport free in large cities.",
+        "uz": "Bu palata yirik shaharlarda jamoat transportini bepul qilgan boʻlardi.",
+        "ru": "Эта палата сделала бы общественный транспорт бесплатным в крупных городах."
+      }
+    },
+    {
+      "id": "motion-youth-council",
+      "review_status": "draft",
+      "topic": "governance",
+      "difficulty": "intermediate",
+      "motion": {
+        "en": "This house would create a youth council that must be consulted on every new city law.",
+        "uz": "Bu palata har bir yangi shahar qarori boʻyicha maslahat olinishi shart boʻlgan yoshlar kengashini tuzgan boʻlardi.",
+        "ru": "Эта палата создала бы молодёжный совет, с которым обязаны советоваться по каждому новому городскому решению."
+      }
+    },
+    {
+      "id": "motion-local-shops",
+      "review_status": "draft",
+      "topic": "economy",
+      "difficulty": "advanced",
+      "motion": {
+        "en": "This house would give tax relief to small local shops over large chains.",
+        "uz": "Bu palata yirik tarmoqlarga nisbatan kichik mahalliy doʻkonlarga soliq imtiyozi bergan boʻlardi.",
+        "ru": "Эта палата дала бы налоговые льготы небольшим местным магазинам, а не крупным сетям."
+      }
+    },
+    {
+      "id": "motion-space",
+      "review_status": "draft",
+      "topic": "technology",
+      "difficulty": "advanced",
+      "motion": {
+        "en": "This house believes space exploration should be led by international bodies, not private companies.",
+        "uz": "Bu palata koinotni oʻrganishga xususiy kompaniyalar emas, xalqaro tashkilotlar boshchilik qilishi kerak deb hisoblaydi.",
+        "ru": "Эта палата считает, что освоением космоса должны руководить международные организации, а не частные компании."
+      }
+    },
+    {
+      "id": "motion-water",
+      "review_status": "draft",
+      "topic": "environment",
+      "difficulty": "advanced",
+      "motion": {
+        "en": "This house believes countries sharing a river should manage it through a joint body with binding decisions.",
+        "uz": "Bu palata bitta daryodan foydalanadigan davlatlar uni majburiy qarorlar qabul qiladigan qoʻshma organ orqali boshqarishi kerak deb hisoblaydi.",
+        "ru": "Эта палата считает, что страны, использующие одну реку, должны управлять ею через совместный орган с обязательными решениями."
+      }
+    },
+    {
+      "id": "motion-veto",
+      "review_status": "draft",
+      "topic": "governance",
+      "difficulty": "advanced",
+      "motion": {
+        "en": "This house would limit the veto in the UN Security Council in cases of mass atrocities.",
+        "uz": "Bu palata ommaviy vahshiyliklar holatlarida BMT Xavfsizlik Kengashidagi veto huquqini cheklagan boʻlardi.",
+        "ru": "Эта палата ограничила бы право вето в Совете Безопасности ООН в случаях массовых зверств."
+      }
+    }
+  ]
+}
